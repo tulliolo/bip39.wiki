@@ -1,4 +1,3 @@
-***
 <p align="center">
 This software is released under the <a href="https://mit-license.org/">MIT</a> license.
 </p>
