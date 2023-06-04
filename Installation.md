@@ -20,4 +20,11 @@ wget https://github.com/tulliolo/bip39/archive/refs/tags/v0.2.tar.gz
 tar –xvzf v0.2.tar.gz
 cd bip39-0.2
 ```
-**N.B.**: "v0.2" is the latest version available at the time of writing. If available, you can replace "v0.2" with a later version of your choice. 
+**N.B.**: "v0.2" is the latest version available at the time of writing. If available, you can replace "v0.2" with a later version of your choice.
+
+#### [OPTIONAL] Create a virtual environment
+You can easily create a virtual environment for this project running the following commands:
+```
+python3 -m venv venv
+source venv/bin/activate
+```
