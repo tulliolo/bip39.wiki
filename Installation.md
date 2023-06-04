@@ -41,8 +41,7 @@ python3 -m pytest tests/test_*.py
 ```
 
 ### Check installation
-In order to check the installation, run the following command (the output should look like below):
+In order to check the installation, run the following command:
 ```
-$ bip39-cli -v
-bip39-cli v0.2
+bip39-cli -v
 ```
