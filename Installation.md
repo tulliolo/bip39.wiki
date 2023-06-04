@@ -17,7 +17,7 @@ In order to install the software from sources, perform the following steps.
 Choose a proper directory and run the following commands:
 ```
 wget https://github.com/tulliolo/bip39/archive/refs/tags/v0.2.tar.gz
-tar –xvzf bip39-0.2.tar.gz
+tar –xvzf v0.2.tar.gz
 cd bip39-0.2
 ```
 **N.B.**: "v0.2" is the latest version available at the time of writing. If available, you can replace "v0.2" with a later version of your choice. 
