@@ -39,3 +39,10 @@ If you want to install and run the tests, run the following commands:
 python3 -m pip install -r requirements-dev.txt
 python3 -m pytest tests/test_*.py
 ```
+
+### Check installation
+In order to check the installation, run the following command (the output should look like below):
+```
+$ bip39-cli -v
+bip39-cli v0.2
+```
