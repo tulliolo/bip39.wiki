@@ -28,3 +28,14 @@ You can easily create a virtual environment for this project running the followi
 python3 -m venv venv
 source venv/bin/activate
 ```
+
+#### Install the sources
+In order to install the project, run the following command:
+```
+python3 -m pip install .
+```
+If you want to install and run the tests, run the following commands:
+```
+python3 -m pip install -r requirements-dev.txt
+python3 -m pytest tests/test_*.py
+```
